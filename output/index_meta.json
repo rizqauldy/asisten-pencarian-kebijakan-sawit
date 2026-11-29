@@ -1,0 +1,21 @@
+{
+  "model_name": "intfloat/multilingual-e5-small",
+  "passage_prefix": "passage: ",
+  "query_prefix": "query: ",
+  "normalized": true,
+  "num_chunks": 903,
+  "embedding_dim": 384,
+  "dtype": "float32",
+  "encode_time_sec": 127.66,
+  "doc_counts": {
+    "Sustainability-Report-AAL-2025-1.pdf": 90,
+    "SKKNI 2019-237.pdf": 720,
+    "Permentan_05-2025.pdf": 93
+  },
+  "category_counts": {
+    "Kebijakan Internal Korporasi": 90,
+    "Standar Operasional Teknis": 720,
+    "Regulasi Eksternal Pemerintah": 93
+  },
+  "created_at_utc": "2026-11-29T01:40:32.865967+00:00"
+}

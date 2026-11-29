@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q01",
+    "query": "Berapa batas maksimal luas lahan per orang untuk program peremajaan perkebunan kelapa sawit?",
+    "query_type": "faktual",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [12],
+    "notes": "Pasal 36 ayat (2): paling banyak 4 hektare per orang."
+  },
+  {
+    "id": "Q02",
+    "query": "Apa kriteria kelembagaan pekebun seperti Poktan atau Koperasi agar bisa mengajukan peremajaan sawit?",
+    "query_type": "faktual",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [12],
+    "notes": "Pasal 37: minimal 20 pekebun atau hamparan minimal 50 ha dalam jarak maks 10 km."
+  },
+  {
+    "id": "Q03",
+    "query": "Kapan tanaman kelapa sawit memenuhi kriteria untuk dilakukan peremajaan atau replanting?",
+    "query_type": "parafrasa",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [13],
+    "notes": "Pasal 39: umur >25 tahun, produktivitas <=10 ton TBS/ha/tahun pada umur min 7 tahun, atau benih tidak unggul."
+  },
+  {
+    "id": "Q04",
+    "query": "Tanaman sela apa yang wajib ditanam di lahan peremajaan kelapa sawit untuk ketahanan pangan?",
+    "query_type": "faktual",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [22],
+    "notes": "Pasal 70: wajib menanam tanaman sela berupa padi gogo."
+  },
+  {
+    "id": "Q05",
+    "query": "Siapa saja yang berhak menerima beasiswa pendidikan kelapa sawit dan apa syarat utamanya?",
+    "query_type": "faktual",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [7],
+    "notes": "Pasal 13-15: Pekebun, keluarga Pekebun, SDM perkelapasawitan; berprestasi dan/atau tidak mampu secara ekonomi."
+  },
+  {
+    "id": "Q06",
+    "query": "Bantuan mesin pertanian seperti excavator dan traktor diberikan kepada lembaga apa?",
+    "query_type": "faktual",
+    "expected_doc": "Permentan_05-2025.pdf",
+    "expected_pages": [24],
+    "notes": "Pasal 80: mesin pertanian diberikan kepada Koperasi atau Kelembagaan Pekebun Lainnya."
+  },
+  {
+    "id": "Q07",
+    "query": "Bagaimana cara melaporkan dugaan pelanggaran melalui saluran Whistleblowing System di Astra Agro?",
+    "query_type": "faktual",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [10, 11],
+    "notes": "Hal. 10-11: alur WBS dan kanal email whistle.blowing@astra-agro.co.id, SMS/WA, Fax, website, kotak surat."
+  },
+  {
+    "id": "Q08",
+    "query": "Siapa ketua dan anggota Komite WBS yang bertugas menginvestigasi laporan pelanggaran?",
+    "query_type": "faktual",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [10],
+    "notes": "Hal. 10: Ketua VP IARM, anggota VP HCGA dan VP CLG."
+  },
+  {
+    "id": "Q09",
+    "query": "Apa saja tahapan penanganan keluhan atau pengaduan masyarakat di sekitar operasional perusahaan?",
+    "query_type": "parafrasa",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [12],
+    "notes": "Hal. 12: 6 tahapan Community Grievance Mechanism."
+  },
+  {
+    "id": "Q10",
+    "query": "Bagaimana kebijakan perusahaan dalam mencegah korupsi, gratifikasi, dan konflik kepentingan?",
+    "query_type": "parafrasa",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [7, 9, 13],
+    "notes": "Hal. 7 (Benturan Kepentingan), Hal. 9 (Kode Etik), Hal. 13 (Kebijakan Anti Korupsi)."
+  },
+  {
+    "id": "Q11",
+    "query": "How does Astra Agro protect customer data privacy and manage cybersecurity risks?",
+    "query_type": "lintas_bahasa",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [15],
+    "notes": "Hal. 15: Information Technology Governance & 0 insiden pelanggaran privasi data pelanggan di 2025."
+  },
+  {
+    "id": "Q12",
+    "query": "Apa tindak lanjut entitas anak Astra Agro terhadap denda administratif dari Satgas Penertiban Kawasan Hutan?",
+    "query_type": "faktual",
+    "expected_doc": "Sustainability-Report-AAL-2025-1.pdf",
+    "expected_pages": [14],
+    "notes": "Hal. 14: Kepatuhan terhadap Hukum (Perpres No. 5/2025 & PP No. 45/2025), seluruh tagihan telah dibayar."
+  },
+  {
+    "id": "Q13",
+    "query": "Bagaimana aturan pembukaan lahan budidaya kelapa sawit tanpa membakar atau zero burning?",
+    "query_type": "faktual",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [38, 39, 40],
+    "notes": "Unit A.01KSW00.006.1: Menyiapkan Lahan Budidaya Tanaman Kelapa Sawit (zero burning)."
+  },
+  {
+    "id": "Q14",
+    "query": "Apa yang dimaksud dengan kastrasi dan tunas pasir serta kapan kastrasi harus dihentikan sebelum panen perdana?",
+    "query_type": "faktual",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [63, 64, 65],
+    "notes": "Unit A.01KSW00.014.1: kastrasi pembuangan bunga, dihentikan 6 bulan sebelum panen perdana."
+  },
+  {
+    "id": "Q15",
+    "query": "Bagaimana cara menghitung Angka Kerapatan Panen dan taksasi produksi harian sebelum panen TBS?",
+    "query_type": "faktual",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [81, 82, 83],
+    "notes": "Unit A.01KSW00.020.1: Mempersiapkan Panen Tandan Buah Segar (TBS)."
+  },
+  {
+    "id": "Q16",
+    "query": "Apa metode konservasi tanah dan air secara fisik maupun biologi di perkebunan sawit?",
+    "query_type": "parafrasa",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [69, 70, 71],
+    "notes": "Unit A.01KSW00.016.1: teras kontur, teras individu, rorak, serta LCC (Legume Cover Crop)."
+  },
+  {
+    "id": "Q17",
+    "query": "Sampai umur berapa tahun penyisipan tanaman kelapa sawit yang mati atau pertumbuhannya kurang optimal boleh dilakukan?",
+    "query_type": "faktual",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [9, 57],
+    "notes": "Hal. 9 (Pengertian #22) & Hal. 57 (Unit A.01KSW00.012.1): maksimal sampai tanaman berumur 3 tahun."
+  },
+  {
+    "id": "Q18",
+    "query": "Langkah keselamatan kerja dan alat pelindung diri apa yang harus disiapkan pekerja kebun?",
+    "query_type": "parafrasa",
+    "expected_doc": "SKKNI 2019-237.pdf",
+    "expected_pages": [23, 24, 25],
+    "notes": "Unit A.01KSW00.001.1: Menerapkan Prosedur Keselamatan dan Kesehatan Kerja (K3)."
+  }
+]
