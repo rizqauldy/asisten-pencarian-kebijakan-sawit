@@ -3,3 +3,6 @@ tqdm==4.66.2
 numpy>=1.26.0
 sentence-transformers>=3.0.0
 scikit-learn>=1.4.0
+streamlit
+onnxruntime
+tokenizers
