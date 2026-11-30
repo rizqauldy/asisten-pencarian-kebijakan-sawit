@@ -1,9 +1,9 @@
-"""Konfigurasi terpusat untuk modul Data Processing (Ekstraksi & Text Chunking)."""
+"""Konfigurasi terpusat untuk modul Data Processing dan Semantic Search."""
 
 from pathlib import Path
 
 # ---------------------------------------------------------------------------
-# Direktori sumber (drive E:)
+# Direktori sumber (drive E:) - Modul Data Processing (Rizq)
 # ---------------------------------------------------------------------------
 SOURCE_DIR = Path("E:/")
 
@@ -20,14 +20,14 @@ SOURCE_FILES = {
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------------------
-# Direktori lokal (opsional, untuk portabilitas ke mesin lain)
+# Direktori lokal & output
 # ---------------------------------------------------------------------------
 LOCAL_DATA_DIR = PROJECT_ROOT / "data"
 OUTPUT_DIR = PROJECT_ROOT / "output"
 OUTPUT_FILE = "processed_chunks.json"
 
 # ---------------------------------------------------------------------------
-# Parameter chunking
+# Parameter chunking - Modul Data Processing (Rizq)
 # ---------------------------------------------------------------------------
 CHUNK_SIZE = 700
 CHUNK_OVERLAP = 120
@@ -64,3 +64,34 @@ NOISE_RULES = {
         (r"\s+", " "),             # collapse whitespace
     ],
 }
+
+# ---------------------------------------------------------------------------
+# Parameter Embedding & Semantic Search - Modul NLP (Akmal)
+# ---------------------------------------------------------------------------
+# Model multilingual-e5-small dipilih karena:
+# 1. Mendukung lintas bahasa (ID & EN pada Sustainability Report AAL 2025)
+# 2. Ringan di CPU (~470 MB, 384 dimensi) dengan akurasi retrieval tinggi
+EMBEDDING_MODEL_NAME = "intfloat/multilingual-e5-small"
+
+# Prefiks khusus keluarga model E5 (otomatis diabaikan jika model bukan E5)
+E5_PASSAGE_PREFIX = "passage: "
+E5_QUERY_PREFIX = "query: "
+
+# File output indeks vektor & metadata
+CHUNKS_PATH = OUTPUT_DIR / OUTPUT_FILE
+EMBEDDINGS_FILE = "chunk_embeddings.npy"
+EMBEDDINGS_PATH = OUTPUT_DIR / EMBEDDINGS_FILE
+INDEX_META_FILE = "index_meta.json"
+INDEX_META_PATH = OUTPUT_DIR / INDEX_META_FILE
+
+# Parameter default pencarian
+EMBEDDING_BATCH_SIZE = 32
+DEFAULT_TOP_K = 5
+DEFAULT_MIN_SCORE = 0.0
+
+# ---------------------------------------------------------------------------
+# Parameter Evaluasi Teknis - Modul NLP (Akmal)
+# ---------------------------------------------------------------------------
+EVAL_QUERIES_PATH = LOCAL_DATA_DIR / "eval_queries.json"
+EVAL_REPORT_JSON_PATH = OUTPUT_DIR / "evaluation_report.json"
+EVAL_REPORT_MD_PATH = OUTPUT_DIR / "evaluation_report.md"
